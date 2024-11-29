@@ -1,5 +1,5 @@
 ## 🦰 팀원 소개 
-| BackEnd | BackEnd | FrontEnd | FrontEnd | DESIGN |
+| BackEnd | BackEnd | FrontEnd | FrontEnd | Design |
 |--------|--------|--------|--------|--------|
 | 이미지 | 이미지 | 이미지 | 이미지 | 이미지 |
 | 김람운 | 김윤아 | 정우진 | 이희연 | 김규리 |
